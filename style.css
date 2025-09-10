@@ -1,0 +1,319 @@
+:root{
+  --grad1: #a64dff;   /* purple */
+  --grad2: #ff4d94;   /* pink */
+  --muted: #6c6c78;
+  --bg: #fff9fc;
+  --partners-dark: #8b3dff;
+  --partners-light: #ff6aa7;
+}
+
+/* Base */
+*{ box-sizing: border-box; }
+html,body{ height:100%; margin:0; font-family:"Poppins",sans-serif; background:var(--bg); color:#222; -webkit-font-smoothing:antialiased; }
+a { text-decoration:none; color:inherit; }
+
+/* avoid navbar overlap */
+body { padding-top:86px; }
+
+/* NAVBAR */
+.navbar-brand{ font-weight:700; font-size:1.15rem; color:#241f2c; }
+.navbar .navbar-nav { gap:1.2rem; }
+.navbar .nav-link { color:#333; font-weight:600; padding: .35rem .5rem; }
+.nav-actions { gap:.5rem; }
+
+/* Sign In button (square/stylish) */
+.btn-sign{
+  background: #fff;
+  border:1px solid rgba(0,0,0,0.08);
+  padding:.42rem .8rem;
+  border-radius:10px;         /* slightly square */
+  box-shadow: 0 6px 14px rgba(15,15,20,0.04);
+  font-weight:600;
+}
+
+/* Free Trial button (gradient, square-ish) */
+.btn-trial{
+  background: linear-gradient(90deg,var(--grad2),var(--grad1));
+  color:#fff;
+  padding:.45rem .9rem;
+  border-radius:10px;
+  border:none;
+  font-weight:700;
+  box-shadow: 0 10px 30px rgba(166,77,255,0.12);
+}
+
+
+
+/* HERO */
+.hero-section{ padding-bottom: 40px; }
+.hero-title{
+  font-size:2.8rem;
+  font-weight:800;
+  line-height:1.02;
+  color:#15121a;
+  margin:0;
+}
+.hero-paragraph{
+  color:#6b6b78;
+  margin-top:1rem;
+  max-width:560px;
+}
+
+/* CTA */
+.btn-cta{
+  background: linear-gradient(90deg,var(--grad1),var(--grad2));
+  color:#fff;
+  border:none;
+  padding:.65rem 1.15rem;
+  border-radius:30px;
+  font-weight:700;
+  box-shadow: 0 18px 40px rgba(166,77,255,0.08);
+}
+
+/* what's etech link */
+.whats-etech{ color:#0f0c1a; font-weight:600; font-size:.95rem; }
+
+/* HERO figure: gradient round background + dotted border */
+.hero-figure{
+  width:460px;
+  height:460px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto;
+  position:relative;
+  background: linear-gradient(135deg, rgba(166,77,255,0.12), rgba(255,77,148,0.12));
+  box-shadow: 0 24px 60px rgba(166,77,255,0.08);
+}
+.hero-figure::after{
+  content:"";
+  position:absolute;
+  inset:18px;
+  border-radius:50%;
+  border:6px dashed rgba(166,77,255,0.25);
+  pointer-events:none;
+}
+.hero-img{ width:70%; border-radius:14px; box-shadow: 0 20px 50px rgba(15,15,20,0.08); }
+
+/* PARTNERS STRIP - updated to match screenshot (strong gradient)*/
+.partners-strip{
+  background: linear-gradient(90deg, var(--grad1), var(--grad2));
+  margin-top:18px;
+  border-radius:8px;
+}
+.partners-strip .container{ padding:6px 12px; }
+.partner-logo{
+  height:36px;
+  opacity:0.95;
+  filter:brightness(0) invert(1); /* make logos white-ish for perfect contrast (use white logos if available) */
+}
+
+/* SEARCH */
+.search-section{ padding-top:28px; padding-bottom:28px; }
+.search-title{ font-weight:700; color:#2a2430; }
+
+/* input group: search icon inside, square-ish input */
+.search-group .search-icon{
+  background:transparent;
+  border:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:48px;
+}
+.search-input{
+  border-radius:8px;
+  padding:12px 14px;
+  border:1px solid rgba(0,0,0,0.06);
+  box-shadow: none;
+}
+
+/* search button shape changed (rectangular with small radius) */
+.btn-search{
+  background: linear-gradient(90deg,var(--grad1),var(--grad2));
+  color:#fff;
+  padding:.55rem .95rem;
+  border-radius:10px; /* new shape */
+  border:none;
+  font-weight:700;
+  box-shadow: 0 12px 30px rgba(166,77,255,0.08);
+}
+
+/* BENEFITS */
+.benefits-section{ padding-top:30px; padding-bottom:30px; background:transparent; }
+.collage-wrap{ max-width:420px; border-radius:28px; padding:12px; background:linear-gradient(180deg,#fff,#fff); display:inline-block; border:6px dashed rgba(166,77,255,0.12); box-shadow: 0 22px 55px rgba(166,77,255,0.04); }
+.collage-img{ border-radius:16px; display:block; width:100%; }
+
+.benefits-heading{ font-size:1.45rem; font-weight:700; margin-bottom:.6rem; color:#111; }
+.grad-text{
+  background: linear-gradient(90deg,var(--grad1),var(--grad2));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  display:inline-block;
+}
+.benefit-list li{ margin:14px 0; color:#4a4a55; display:flex; align-items:flex-start; gap:12px; }
+.icon-wrap{
+  width:36px; height:36px; border-radius:8px; background: linear-gradient(90deg,var(--grad1),var(--grad2)); display:inline-flex; align-items:center; justify-content:center; flex:0 0 36px;
+  box-shadow: 0 8px 20px rgba(166,77,255,0.08);
+}
+
+/* POPULAR COURSES (corrected gradient colors & white heading) */
+.popular-courses{
+  background: linear-gradient(180deg,var(--grad1),var(--grad2));
+  padding-top:30px;
+  padding-bottom:40px;
+}
+.popular-title{ color:#fff; font-weight:800; font-size:1.6rem; margin-bottom:.4rem; }
+.popular-sub{ color:rgba(255,255,255,0.9); max-width:760px; margin:0 auto 1.6rem; }
+
+.course-card{
+  background:#fff;
+  border-radius:18px;
+  padding:16px;
+  box-shadow: 0 18px 40px rgba(21,18,28,0.06);
+  border:1px solid rgba(255,255,255,0.3);
+  position:relative;
+  overflow:visible;
+}
+.course-thumb{ height:170px; object-fit:cover; border-radius:12px; width:100%; display:block; }
+.course-badge{
+  display:inline-block; background:rgba(249,246,255,0.95); padding:6px 10px; border-radius:10px; font-size:.78rem; margin-bottom:8px; color:#6a5a92;
+}
+
+/* rating badge (purple small box) */
+.rating-badge{
+  position:absolute;
+  right:18px;
+  top:14px;
+  background: linear-gradient(90deg,var(--grad1),var(--grad2));
+  color:#fff;
+  padding:.25rem .5rem;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.85rem;
+  box-shadow: 0 12px 30px rgba(166,77,255,0.12);
+}
+
+/* meta row and avatar */
+.meta-row .instructor-avatar{
+  width:34px; height:34px; border-radius:50%; object-fit:cover; border:2px solid #fff; box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+.meta-divider{ height:1px; background:rgba(0,0,0,0.06); border-radius:2px; }
+
+/* INSTRUCTOR */
+.instructor-section{ background:#fff; padding-top:34px; padding-bottom:34px; }
+.instructor-title{ font-size:1.4rem; font-weight:700; margin-bottom:.6rem; }
+.perks-list li{ margin:10px 0; color:#48464f; position:relative; padding-left:18px; }
+/* purple bullet */
+.perks-list li::before{ content:""; width:8px; height:8px; background:linear-gradient(90deg,var(--grad1),var(--grad2)); border-radius:50%; position:absolute; left:0; top:8px; }
+
+/* Instructor figure dotted border + exact gradient shape */
+.instructor-figure{
+  width:280px; height:320px;
+  border-radius:36% 36% 52% 52% / 48% 48% 52% 52%;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg, rgba(166,77,255,0.12), rgba(255,77,148,0.12));
+  border:6px dashed rgba(166,77,255,0.18);
+  box-shadow: 0 18px 40px rgba(255,77,148,0.04);
+}
+.instructor-img{ width:76%; border-radius:12px; }
+
+/* TESTIMONIALS */
+.testimonials-section{ background: linear-gradient(90deg,var(--grad1),var(--grad2)); padding-top:36px; padding-bottom:36px; }
+.test-card{ min-height:150px; border-radius:12px; }
+.test-avatar{ width:60px; height:60px; border-radius:50%; object-fit:cover; display:block; margin:0 auto; }
+.test-name{ color:var(--grad1); font-weight:700; margin-top:6px; }
+
+/* pager */
+.pager-btn{
+  background:transparent; border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 12px; border-radius:8px;
+}
+.page-indicator{ color:#fff; opacity:0.95; padding-top:6px; }
+
+/* Newsletter Section with Curved White Background */
+.newsletter-section {
+  background: #fff;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  padding: 5rem 2rem;
+  margin-top: -50px; /* overlap effect */
+}
+
+/* Gradient Newsletter Box */
+.newsletter {
+  background: linear-gradient(90deg, #a64dff, #ff4d94);
+  border-radius: 20px;
+  padding: 2.5rem;
+  color: #fff;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Newsletter Form */
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.newsletter-form input {
+  border-radius: 10px;
+  border: none;
+  padding: 10px 15px;
+  width: 60%;
+  max-width: 400px;
+  margin-right: 10px;
+}
+
+.newsletter-form input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+.btn-subscribe {
+  background: #fff;
+  color: #a64dff;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-subscribe:hover {
+  background: #f0f0f0;
+  color: #ff4d94;
+}
+
+
+/* FOOTER */
+.site-footer{
+  background: linear-gradient(90deg,var(--grad2),var(--grad1));
+  color:#fff;
+}
+.site-footer a{ color:#fff; text-decoration:none; }
+.border-white-10{ border-color: rgba(255,255,255,0.1) !important; }
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+  body { padding-top:100px; }
+  .hero-title{ font-size:2rem; }
+  .hero-figure{ width:360px; height:360px; }
+}
+
+@media (max-width: 576px) {
+  .hero-title{ font-size:1.5rem; line-height:1.08; }
+  .hero-figure{ width:260px; height:260px; }
+  .hero-img{ width:78%; }
+  .partner-logo{ height:28px; filter:brightness(0) invert(1); }
+  .course-thumb{ height:150px; }
+  .collage-wrap{ max-width:300px; }
+  .subscribe-box{ margin: 0 auto; }
+  .btn-sign{ display:none; }
+}
